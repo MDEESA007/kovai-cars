@@ -1,0 +1,606 @@
+/* =================================
+   BUY CARS - MAIN PAGE
+================================= */
+
+.buycars-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f6f7f8;
+  color: #142438;
+  font-family: inherit;
+}
+
+/* HERO */
+
+.inventory-hero {
+  min-height: 310px;
+  padding: 75px 7%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(110deg, #0d1b2a, #1c3045);
+  position: relative;
+  overflow: hidden;
+}
+
+.inventory-hero::after {
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(190, 151, 86, 0.2);
+  border-radius: 50%;
+  right: 8%;
+  top: -110px;
+  box-shadow:
+    0 0 0 35px rgba(190, 151, 86, 0.035),
+    0 0 0 70px rgba(190, 151, 86, 0.025);
+}
+
+.inventory-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.inventory-eyebrow {
+  color: #c5a16b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.inventory-hero h1 {
+  color: #fff;
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.15;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.inventory-hero h1 span {
+  color: #c5a16b;
+}
+
+.inventory-hero p {
+  max-width: 570px;
+  color: #c1c9d1;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.inventory-hero-line {
+  width: 65px;
+  height: 3px;
+  background: #c5a16b;
+  margin-top: 28px;
+}
+
+/* INVENTORY SECTION */
+
+.inventory-section {
+  width: 100%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 65px 6%;
+}
+
+.inventory-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.section-label {
+  color: #b18a4a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.inventory-heading h2 {
+  margin: 10px 0;
+  color: #142438;
+  font-size: 31px;
+  font-weight: 700;
+}
+
+.inventory-heading p {
+  color: #7a838c;
+  font-size: 13px;
+}
+
+.inventory-count {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.inventory-count strong {
+  color: #b18a4a;
+  font-size: 29px;
+}
+
+.inventory-count span {
+  color: #7a838c;
+  font-size: 11px;
+}
+
+/* FILTER PANEL */
+
+.inventory-filter-panel {
+  padding: 27px;
+  background: #fff;
+  border: 1px solid #e8eaed;
+  box-shadow: 0 8px 25px rgba(16, 29, 43, 0.045);
+}
+
+.filter-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #edf0f2;
+}
+
+.filter-top > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b18a4a;
+  background: #f8f4ec;
+  font-size: 20px;
+}
+
+.filter-top h3 {
+  color: #142438;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.reset-filter {
+  border: none;
+  background: transparent;
+  color: #a47d40;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.reset-filter:hover {
+  color: #142438;
+}
+
+.inventory-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.filter-group label {
+  color: #65717d;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid #e0e4e8;
+  border-radius: 2px;
+  outline: none;
+  background: #fff;
+  color: #24364a;
+  font-family: inherit;
+  font-size: 12px;
+  transition: 0.25s ease;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  border-color: #b18a4a;
+  box-shadow: 0 0 0 2px rgba(177, 138, 74, 0.1);
+}
+
+/* TOOLBAR */
+
+.inventory-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin: 35px 0 22px;
+}
+
+.inventory-toolbar > p {
+  color: #737e88;
+  font-size: 12px;
+}
+
+.inventory-toolbar > p strong {
+  color: #142438;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sort-control label {
+  color: #7c858e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sort-control select {
+  min-width: 175px;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e0e4e8;
+  background: #fff;
+  color: #24364a;
+  outline: none;
+  font-size: 11px;
+}
+
+/* VEHICLE GRID */
+
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 27px;
+  align-items: stretch;
+}
+
+/* VEHICLE CARD */
+
+.inventory-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e9ebed;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inventory-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(17, 31, 46, 0.1);
+}
+
+/* CAR IMAGE */
+
+.inventory-image {
+  width: 100%;
+  height: 225px;
+  position: relative;
+  overflow: hidden;
+  background: #e9edf0;
+}
+
+.inventory-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.inventory-card:hover .inventory-image img {
+  transform: scale(1.045);
+}
+
+.inventory-year {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 7px 12px;
+  background: #142438;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* CARD INFORMATION */
+
+.inventory-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 21px;
+  min-width: 0;
+}
+
+.inventory-title-row {
+  min-height: 75px;
+}
+
+.inventory-brand {
+  color: #b18a4a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.inventory-title-row h3 {
+  margin: 8px 0 0;
+  color: #142438;
+  font-size: 19px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.inventory-model {
+  margin-top: 5px;
+  color: #7d8790;
+  font-size: 11px;
+}
+
+/* SPECS */
+
+.inventory-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 17px 0;
+  margin-top: 12px;
+  border-top: 1px solid #edf0f2;
+  border-bottom: 1px solid #edf0f2;
+}
+
+.inventory-specs span {
+  color: #697580;
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.inventory-extra {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 13px;
+}
+
+.inventory-extra span {
+  color: #8a929a;
+  font-size: 10px;
+}
+
+/* PRICE AND DETAILS BUTTON */
+
+.inventory-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 20px;
+  min-height: 80px;
+}
+
+.inventory-price > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.inventory-price small {
+  display: block;
+  color: #939ba3;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.inventory-price h2 {
+  margin-top: 7px;
+  color: #b18a4a;
+  font-size: 18px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.details-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  min-height: 42px;
+  padding: 0 15px;
+  background: #142438;
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+.details-btn span {
+  font-size: 15px;
+  transition: transform 0.3s ease;
+}
+
+.details-btn:hover {
+  background: #bd9658;
+  color: #142438;
+}
+
+.details-btn:hover span {
+  transform: translateX(4px);
+}
+
+/* NO RESULTS */
+
+.no-cars-found {
+  padding: 75px 20px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e9ebed;
+}
+
+.no-cars-icon {
+  color: #b18a4a;
+  font-size: 45px;
+}
+
+.no-cars-found h3 {
+  margin: 15px 0 10px;
+  color: #142438;
+  font-size: 23px;
+}
+
+.no-cars-found p {
+  max-width: 450px;
+  margin: auto;
+  color: #7b858f;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.no-cars-found button {
+  margin-top: 22px;
+  padding: 13px 23px;
+  border: none;
+  background: #142438;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.no-cars-found button:hover {
+  background: #b18a4a;
+  color: #142438;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+  .inventory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inventory-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .inventory-hero {
+    min-height: 270px;
+    padding: 60px 6%;
+  }
+
+  .inventory-section {
+    padding: 45px 5%;
+  }
+
+  .inventory-heading {
+    align-items: flex-start;
+  }
+
+  .inventory-heading h2 {
+    font-size: 25px;
+  }
+
+  .inventory-count strong {
+    font-size: 23px;
+  }
+
+  .inventory-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .inventory-image {
+    height: 240px;
+  }
+
+  .inventory-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sort-control {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .sort-control select {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .inventory-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .inventory-filter-panel {
+    padding: 18px;
+  }
+
+  .filter-top {
+    align-items: flex-start;
+  }
+
+  .inventory-heading {
+    flex-direction: column;
+  }
+
+  .inventory-count {
+    align-items: flex-start;
+  }
+
+  .inventory-price {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .inventory-price h2 {
+    font-size: 20px;
+  }
+
+  .details-btn {
+    width: 100%;
+    min-height: 45px;
+  }
+
+  .inventory-image {
+    height: 215px;
+  }
+}

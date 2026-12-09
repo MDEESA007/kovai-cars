@@ -349,3 +349,521 @@
     padding: 45px 18px;
   }
 }
+/* =====================================
+   SELL YOUR CAR - PREMIUM FORM
+===================================== */
+
+.sell-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f6f8;
+  color: #142438;
+}
+
+.sell-form-box {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #e8e9eb;
+  border-radius: 10px;
+  box-shadow: 0 12px 35px rgba(20, 36, 56, 0.07);
+  box-sizing: border-box;
+}
+
+.sell-form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sell-form-box label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #142438;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sell-form-box input,
+.sell-form-box select,
+.sell-form-box textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  border: 1px solid #dfe3e8;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #26384b;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sell-form-box input:focus,
+.sell-form-box select:focus,
+.sell-form-box textarea:focus {
+  border-color: #b18a4a;
+  box-shadow: 0 0 0 3px rgba(177, 138, 74, 0.1);
+}
+
+.sell-form-box textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.sell-form-box input[type="file"] {
+  min-height: auto;
+  padding: 12px;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.sell-form-box input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 9px 15px;
+  border: none;
+  border-radius: 4px;
+  background: #17283c;
+  color: #ffffff;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.sell-form-box button[type="submit"] {
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 20px;
+  border: 1px solid #17283c;
+  border-radius: 5px;
+  background: #17283c;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sell-form-box button[type="submit"]:hover {
+  border-color: #b18a4a;
+  background: #b18a4a;
+  transform: translateY(-2px);
+}
+
+.sell-form-box .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sell-form-box .form-grid > * {
+  min-width: 0;
+}
+
+/* SELL FORM RESPONSIVE */
+
+@media (max-width: 768px) {
+  .sell-form-box {
+    padding: 28px 22px;
+  }
+
+  .sell-form-box .form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sell-form-box {
+    padding: 22px 16px;
+    border-radius: 7px;
+  }
+
+  .sell-form-box form {
+    gap: 16px;
+  }
+
+  .sell-form-box input,
+  .sell-form-box select,
+  .sell-form-box textarea {
+    font-size: 12px;
+  }
+}
+/* =========================================
+   KOVAI CARS - SELL YOUR CAR
+========================================= */
+
+.sell-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f6f8;
+  color: #17283c;
+}
+
+/* SELL HERO */
+
+.sell-page .sell-hero {
+  min-height: 360px;
+  padding: 85px 7%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(9, 22, 36, 0.96),
+      rgba(9, 22, 36, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=90")
+    center/cover no-repeat;
+}
+
+.sell-page .inner-hero-content {
+  max-width: 700px;
+}
+
+.sell-page .gold-label {
+  display: inline-block;
+  color: #bd9252;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sell-page .sell-hero h1 {
+  margin: 20px 0;
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.12;
+}
+
+.sell-page .sell-hero p {
+  max-width: 550px;
+  color: #d1d8df;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* SELL CONTENT */
+
+.sell-content {
+  width: 100%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 75px 6%;
+}
+
+.sell-intro {
+  max-width: 700px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.sell-intro h2 {
+  margin: 13px 0;
+  color: #17283c;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.sell-intro p {
+  color: #727e8b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* MAIN LAYOUT */
+
+.sell-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.5fr);
+  align-items: start;
+  gap: 30px;
+}
+
+/* LEFT INFORMATION PANEL */
+
+.sell-info-panel {
+  position: sticky;
+  top: 25px;
+  padding: 25px;
+  border-radius: 12px;
+  background: #101d2b;
+  color: #ffffff;
+  box-shadow: 0 12px 35px rgba(16,29,43,0.12);
+}
+
+.sell-info-image {
+  width: 100%;
+  height: 190px;
+  margin-bottom: 25px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.sell-info-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.sell-info-image:hover img {
+  transform: scale(1.06);
+}
+
+.sell-info-panel h2 {
+  margin: 14px 0;
+  color: #ffffff;
+  font-size: 25px;
+  line-height: 1.35;
+}
+
+.sell-info-panel > p {
+  color: #b9c3ce;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.sell-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+.sell-benefit > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(196,154,90,0.16);
+  color: #d2aa68;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sell-benefit h4 {
+  margin: 0 0 6px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.sell-benefit p {
+  margin: 0;
+  color: #aeb9c5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* FORM CONTAINER */
+
+.sell-form-box {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 35px;
+  border: 1px solid #e9edf1;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(20,35,50,0.06);
+}
+
+.sell-form-heading {
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e9edf1;
+}
+
+.sell-form-heading h2 {
+  margin: 0 0 8px;
+  color: #17283c;
+  font-size: 25px;
+}
+
+.sell-form-heading p {
+  margin: 0;
+  color: #84909c;
+  font-size: 13px;
+}
+
+.sell-success {
+  margin-bottom: 25px;
+  padding: 15px;
+  border: 1px solid #b9e4ca;
+  border-radius: 7px;
+  background: #eaf8ef;
+  color: #217543;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* FORM SECTION HEADINGS */
+
+.sell-form-box .form-section-title {
+  margin: 32px 0 20px;
+  padding-left: 12px;
+  border-left: 3px solid #bd9252;
+  color: #17283c;
+  font-size: 17px;
+}
+
+/* FORM GRID */
+
+.sell-form-box .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sell-form-box .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.sell-form-box .form-group.full-width,
+.sell-form-box .full-width {
+  grid-column: 1 / -1;
+}
+
+.sell-form-box .form-group label {
+  color: #354457;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sell-form-box input,
+.sell-form-box select,
+.sell-form-box textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #dce2e8;
+  border-radius: 6px;
+  outline: none;
+  background: #ffffff;
+  color: #17283c;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sell-form-box textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.sell-form-box input:focus,
+.sell-form-box select:focus,
+.sell-form-box textarea:focus {
+  border-color: #bd9252;
+  box-shadow: 0 0 0 3px rgba(189,146,82,0.13);
+}
+
+.sell-form-box input[type="file"] {
+  padding: 10px;
+  background: #f8f9fb;
+}
+
+.sell-form-box .form-group small {
+  color: #43865a;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* SUBMIT BUTTON */
+
+.sell-submit-btn {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 25px;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #bd9252;
+  color: #101d2b;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sell-submit-btn:hover {
+  background: #d4ad72;
+  transform: translateY(-2px);
+}
+
+.sell-form-note {
+  margin-top: 16px;
+  color: #84909c;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .sell-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sell-info-panel {
+    position: static;
+  }
+
+  .sell-info-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sell-page .sell-hero {
+    min-height: 310px;
+    padding: 60px 6%;
+  }
+
+  .sell-content {
+    padding: 45px 5%;
+  }
+
+  .sell-info-panel {
+    padding: 20px;
+  }
+
+  .sell-info-image {
+    height: 190px;
+  }
+
+  .sell-form-box {
+    padding: 22px 16px;
+  }
+
+  .sell-form-box .form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .sell-form-box .form-group.full-width,
+  .sell-form-box .full-width {
+    grid-column: auto;
+  }
+
+  .sell-form-heading h2 {
+    font-size: 21px;
+  }
+}

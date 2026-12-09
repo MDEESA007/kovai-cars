@@ -1,52 +1,152 @@
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import cars from "../data/cars";
+
 function SearchBar() {
-  const handleSearch = () => {
-    document.getElementById("cars")?.scrollIntoView({
-      behavior: "smooth"
-    });
+
+  const navigate = useNavigate();
+
+  const [brand, setBrand] = useState("");
+  const [budget, setBudget] = useState("");
+  const [fuel, setFuel] = useState("");
+
+  const brands = [
+    ...new Set(cars.map((car) => car.brand))
+  ].sort();
+
+  const handleSearch = (e) => {
+
+    e.preventDefault();
+
+    const params = new URLSearchParams();
+
+    if (brand) {
+      params.set("brand", brand);
+    }
+
+    if (budget) {
+      params.set("budget", budget);
+    }
+
+    if (fuel) {
+      params.set("fuel", fuel);
+    }
+
+    navigate(`/buy-cars?${params.toString()}`);
+
   };
 
   return (
-    <div className="search-box">
+
+    <form className="search-box" onSubmit={handleSearch}>
 
       <div className="search-field">
-        <label>BRAND</label>
-        <select>
-          <option>All Brands</option>
-          <option>BMW</option>
-          <option>Mercedes-Benz</option>
-          <option>Audi</option>
-          <option>Toyota</option>
-          <option>Hyundai</option>
+
+        <label htmlFor="search-brand">
+          BRAND
+        </label>
+
+        <select
+          id="search-brand"
+          value={brand}
+          onChange={(e) => setBrand(e.target.value)}
+        >
+
+          <option value="">
+            All Brands
+          </option>
+
+          {brands.map((item) => (
+            <option value={item} key={item}>
+              {item}
+            </option>
+          ))}
+
         </select>
+
       </div>
 
       <div className="search-field">
-        <label>YOUR BUDGET</label>
-        <select>
-          <option>Select Budget</option>
-          <option>Below ₹5 Lakh</option>
-          <option>₹5 - ₹10 Lakh</option>
-          <option>₹10 - ₹25 Lakh</option>
-          <option>Above ₹25 Lakh</option>
+
+        <label htmlFor="search-budget">
+          YOUR BUDGET
+        </label>
+
+        <select
+          id="search-budget"
+          value={budget}
+          onChange={(e) => setBudget(e.target.value)}
+        >
+
+          <option value="">
+            Any Budget
+          </option>
+
+          <option value="under10">
+            Below ₹10 Lakh
+          </option>
+
+          <option value="10to20">
+            ₹10 - ₹20 Lakh
+          </option>
+
+          <option value="20to40">
+            ₹20 - ₹40 Lakh
+          </option>
+
+          <option value="above40">
+            Above ₹40 Lakh
+          </option>
+
         </select>
+
       </div>
 
       <div className="search-field">
-        <label>FUEL TYPE</label>
-        <select>
-          <option>All Fuel Types</option>
-          <option>Petrol</option>
-          <option>Diesel</option>
-          <option>Electric</option>
-          <option>Hybrid</option>
+
+        <label htmlFor="search-fuel">
+          FUEL TYPE
+        </label>
+
+        <select
+          id="search-fuel"
+          value={fuel}
+          onChange={(e) => setFuel(e.target.value)}
+        >
+
+          <option value="">
+            All Fuel Types
+          </option>
+
+          <option value="Petrol">
+            Petrol
+          </option>
+
+          <option value="Diesel">
+            Diesel
+          </option>
+
+          <option value="Electric">
+            Electric
+          </option>
+
+          <option value="Hybrid">
+            Hybrid
+          </option>
+
         </select>
+
       </div>
 
-      <button className="search-btn" onClick={handleSearch}>
+      <button
+        type="submit"
+        className="search-btn"
+      >
         Search Cars →
       </button>
 
-    </div>
+    </form>
+
   );
 }
 

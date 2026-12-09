@@ -1,85 +1,57 @@
 import { Link } from "react-router-dom";
 
-function SocialIcons() {
+function FooterSocialIcons() {
   return (
-    <div className="footer-social-icons" aria-label="Social media">
-      <span className="footer-social-icon instagram-icon" aria-label="Instagram">
+    <div className="footer-social-icons">
+      <a
+        href="https://www.instagram.com/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Instagram"
+        className="social-instagram"
+      >
         <svg viewBox="0 0 24 24">
-          <defs>
-            <linearGradient id="footerInstagramGradient" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#FFDC80" />
-              <stop offset="50%" stopColor="#F77737" />
-              <stop offset="100%" stopColor="#C13584" />
-            </linearGradient>
-          </defs>
-
-          <rect
-            x="3"
-            y="3"
-            width="18"
-            height="18"
-            rx="5"
-            fill="none"
-            stroke="url(#footerInstagramGradient)"
-            strokeWidth="2"
-          />
-
-          <circle
-            cx="12"
-            cy="12"
-            r="4"
-            fill="none"
-            stroke="#E1306C"
-            strokeWidth="2"
-          />
-
-          <circle cx="18" cy="6" r="1.2" fill="#F77737" />
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.5" cy="6.5" r="1" className="icon-fill" />
         </svg>
-      </span>
+      </a>
 
-      <span className="footer-social-icon facebook-icon" aria-label="Facebook">
+      <a
+        href="https://www.facebook.com/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Facebook"
+        className="social-facebook"
+      >
         <svg viewBox="0 0 24 24">
-          <path
-            d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5C17.3 1.3 16.3 1.2 15 1.2c-3.2 0-5 1.9-5 5.3V9H7v4h3v8"
-            fill="#1877F2"
-            stroke="#1877F2"
-            strokeWidth="1"
-          />
+          <path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h1.7V1.4C17 1.2 15.9 1 14.6 1 11.4 1 9.5 2.9 9.5 6.4V9H6v4h3.5v8H14z" />
         </svg>
-      </span>
+      </a>
 
-      <span className="footer-social-icon x-icon" aria-label="X">
+      <a
+        href="https://www.youtube.com/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="YouTube"
+        className="social-youtube"
+      >
         <svg viewBox="0 0 24 24">
-          <path d="M4 3h4.5L20 21h-4.5L4 3Z" fill="#FFFFFF" />
-          <path d="M20 3 4 21" stroke="#FFFFFF" strokeWidth="2" />
+          <path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5zM9.8 15.4V8.6l5.9 3.4z" />
         </svg>
-      </span>
+      </a>
 
-      <span className="footer-social-icon threads-icon" aria-label="Threads">
+      <a
+        href="https://x.com/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="X"
+        className="social-x"
+      >
         <svg viewBox="0 0 24 24">
-          <path
-            d="M12 21c-5.2 0-8.5-3.6-8.5-9s3.3-9 8.5-9c4.8 0 8 2.9 8.5 7.2"
-            fill="none"
-            stroke="#FFFFFF"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-          />
-          <path
-            d="M12 16c-2.5 0-4-1.4-4-3.4 0-2 1.5-3.4 4-3.4 3.7 0 5.5 2.3 5.5 5.1 0 2.7-2 4.7-5 4.7"
-            fill="none"
-            stroke="#FFFFFF"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-          />
-          <path
-            d="M12 9.2c3.8 0 6.8 1.6 8.5 4.5"
-            fill="none"
-            stroke="#FFFFFF"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-          />
+          <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2zM17.8 19.8h1.7L7.1 4.1H5.3z" />
         </svg>
-      </span>
+      </a>
     </div>
   );
 }
@@ -88,10 +60,14 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer-main">
+
         <div className="footer-brand">
-          <Link to="/" className="logo">
-            KOVAI<span>CARS.</span>
-            <small>PREMIUM AUTOMOBILES</small>
+          <Link to="/" className="footer-logo-link">
+            <img
+              src="/images/kovai-cars-logo.png"
+              alt="Kovai Cars Premium Automobiles"
+              className="footer-logo-image"
+            />
           </Link>
 
           <p>
@@ -99,7 +75,7 @@ function Footer() {
             that matches your lifestyle.
           </p>
 
-          <SocialIcons />
+          <FooterSocialIcons />
         </div>
 
         <div className="footer-links">
@@ -119,14 +95,13 @@ function Footer() {
 
         <div className="footer-links footer-location">
           <h4>Our Location</h4>
-
           <p>Coimbatore, Tamil Nadu</p>
           <p>India</p>
 
           <div className="footer-map">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7831.877904298575!2d76.98435900000001!3d11.043204!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8fca8ea954ccd%3A0x6d79791fad302083!2sTrend%20Code%20Technology!5e0!3m2!1sen!2sin!4v1796711867835!5m2!1sen!2sin"
-              title="Trend Code Technology Location - Google Maps"
+              title="Kovai Cars Location"
               loading="lazy"
               allowFullScreen
               referrerPolicy="strict-origin-when-cross-origin"
