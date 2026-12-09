@@ -4,7 +4,7 @@ import Navbar from "../components/navbar";
 import Footer from "../components/footer";
 import cars from "../data/cars";
 
-import "../styles/Cars.css";
+import "../styles/cars.css";
 
 function CarDetails() {
 
