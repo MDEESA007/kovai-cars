@@ -1,0 +1,316 @@
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  min-height: 90px;
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #101d2b;
+  position: relative;
+  z-index: 1000;
+  border-bottom: 1px solid #ffffff18;
+  box-sizing: border-box;
+}
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.logo-image {
+  width: 155px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+  animation: logoFloat 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px rgba(177, 138, 74, 0.25));
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.logo:hover .logo-image {
+  filter: drop-shadow(0 0 10px rgba(212, 173, 112, 0.65));
+  transform: scale(1.04);
+}
+
+@keyframes logoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* NAVIGATION */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: #e1e5e9;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -7px;
+  background: #b18a4a;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #d4ad70;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+/* ACTIONS */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+/* SOCIAL ICONS */
+
+.nav-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #d4ad70;
+  transform: translateY(-3px);
+}
+
+.social-icon svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.social-icon .icon-fill {
+  fill: currentColor;
+  stroke: none;
+}
+
+.social-icon.instagram {
+  color: #e4408b;
+}
+
+.social-icon.facebook {
+  color: #1877f2;
+}
+
+.social-icon.x-twitter,
+.social-icon.threads {
+  color: #ffffff;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 20px;
+  background: #b18a4a;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #b18a4a;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.login-btn:hover {
+  background: #ffffff;
+  color: #142438;
+  border-color: #ffffff;
+}
+
+.login-btn span {
+  font-size: 16px;
+}
+
+/* TEST DRIVE BUTTON - IF USED */
+
+.nav-testdrive-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  background: #b18a4a;
+  color: #ffffff;
+  border: 1px solid #b18a4a;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.nav-testdrive-btn:hover {
+  background: transparent;
+  color: #b18a4a;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(177, 138, 74, 0.2);
+}
+
+.testdrive-icon {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.nav-testdrive-btn:hover .testdrive-icon {
+  transform: translate(3px, -3px);
+}
+
+/* TABLET */
+
+@media (max-width: 1150px) {
+  .navbar {
+    padding: 15px 4%;
+    gap: 16px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .logo-image {
+    width: 130px;
+    height: 58px;
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+
+  .nav-social-icons {
+    gap: 5px;
+  }
+
+  .nav-testdrive-btn {
+    padding: 10px 12px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+    padding: 18px 5%;
+  }
+
+  .logo-image {
+    width: 155px;
+    height: 65px;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 22px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .nav-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-social-icons {
+    gap: 12px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .nav-links {
+    gap: 13px 16px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .login-btn {
+    padding: 10px 17px;
+  }
+
+  .logo-image {
+    width: 140px;
+    height: 58px;
+  }
+}
+
+/* ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-image {
+    animation: none;
+  }
+}
